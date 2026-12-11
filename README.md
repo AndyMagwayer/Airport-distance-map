@@ -1,5 +1,9 @@
 # Airport Distance Map
 
+## How the current demo is wired
+
+[`index.html`](index.html) defines an SVG map with layers for states and airport markers. It loads Vue 2, D3 4 and GSAP over the network, along with helper scripts, then loads [`script.js`](script.js). If the map does not initialize, serve the folder over HTTP and start by checking the external script requests.
+
 ## Overview
 The Airport Distance Map project is a web application that helps users visualize the distances between various airports around the world. It provides an interactive map interface where users can select two different airports and instantly see the distance between them on the map.
 
@@ -13,8 +17,7 @@ The Airport Distance Map project is a web application that helps users visualize
 - HTML5
 - CSS3
 - JavaScript
-- Leaflet.js: Open-source JavaScript library for interactive maps
-- Airport API: Provides airport data (name, location, IATA code, etc.)
+- Vue 2, D3 4, GSAP and helper scripts loaded by `index.html`
 
 ## Setup
 To run the Airport Distance Map project locally, follow these steps:
