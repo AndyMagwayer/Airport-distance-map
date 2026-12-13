@@ -1,5 +1,11 @@
 # Airport Distance Map
 
+## What the overlay shows
+
+The distance readout in [index.html](index.html) is hidden until Vue provides a distance and is labelled in **miles**. The marker label uses the airport's `LocationID`. [main.css](main.css) animates the dashed connector; it does not calculate distances.
+
+The checked-in [script.js](script.js) is empty, so the checkout does not provide a self-contained local calculator. Treat the map as a browser prototype that references external code, not as a flight-planning tool.
+
 ## Overview
 The Airport Distance Map project is a web application that helps users visualize the distances between various airports around the world. It provides an interactive map interface where users can select two different airports and instantly see the distance between them on the map.
 
