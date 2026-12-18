@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## How the connector is drawn
+
+[`index.html`](index.html) binds the SVG connector path’s `d` attribute to Vue’s `markerConnect()` result. [`main.css`](main.css) only animates the stroke. If the line points to the wrong positions after map changes, inspect the generated path and its coordinate system rather than changing the dash style.
