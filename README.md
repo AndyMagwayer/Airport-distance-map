@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Preserve marker interaction classes
+
+[main.css](main.css) changes the marker’s scale on interaction and gives clickable map elements a pointer cursor. If replacing the marker artwork, retain the interactive wrapper and style hooks from [index.html](index.html) so the visual feedback is not tied to only one SVG path.
