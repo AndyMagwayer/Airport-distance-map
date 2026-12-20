@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Match the connector’s dash cycle to its keyframes
+
+[main.css](main.css) uses a 6-on/6-off stroke pattern, while the keyframes shift the offset through 12 units. If changing the dash lengths, update the keyframe offset to match the full pattern length so the animated line can loop without an abrupt jump.
