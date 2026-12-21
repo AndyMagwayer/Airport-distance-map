@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Coordinate bounds are separate from CSS size
+
+The SVG in [index.html](index.html) declares a `-120 -180 1200 780` viewBox. Changing its visible width and height is not the same as shifting that coordinate window. If cropping the map, check edge markers and the connector against the new bounds.
