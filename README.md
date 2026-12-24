@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Marker dots and pointer hit targets
+
+In [index.html](index.html), the airport dot uses radius 3, but a second transparent circle of radius 16 receives `mousemove`, `mouseup` and `mouseleave`. These are distinct visual and input targets. When reducing marker size for a dense map, retain the larger range or test selecting nearby airports before adjusting the displayed dot.
