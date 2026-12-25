@@ -37,3 +37,8 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+
+## Airport marker fill binding
+
+The marker path in [index.html](index.html) uses `fill="{{marker.fill}}"`, while its other dynamic SVG properties use `:` bindings. Vue 2 does not support mustache interpolation in HTML attributes. If marker-specific fill colors do not appear, inspect this binding and use a `:fill` expression in a future adaptation; the default orange fill in [main.css](main.css) is separate.
