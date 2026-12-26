@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Distinguish a zero measurement from no measurement
+
+The mileage heading in [index.html](index.html) uses `v-show="distance"`, so a numeric zero is falsy and hides the heading. If adapting the interface to allow two markers at the same position, represent the unselected state separately from a valid zero-distance result. Keep the readout visible as `0 mi` for that test. The local script is empty; this is a markup-level observation, not a claim about the external calculation.
