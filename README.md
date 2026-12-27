@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Make marker selection independent of mouse-only events
+
+The marker wrappers in [index.html](index.html) use `@mousedown` and airport ranges use `mousemove`, `mouseup` and `mouseleave`; the static markup does not supply explicit keyboard controls. To adapt this map for keyboard access, provide two labeled airport selectors (origin and destination) and update the distance and marker selection through the same state model. The local script is empty, so this is a proposed integration check rather than an implemented control.
