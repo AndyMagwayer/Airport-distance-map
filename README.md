@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Check the animation dependency chain
+
+[index.html](index.html) loads Vue 2.3.4, TweenMax 1.20.2, D3 4.9.1, MorphSVGPlugin and an external CodePen script before the local script. If the SVG shell appears without dynamic elements, inspect the browser console for missing libraries before changing the stylesheet. The protocol-relative MorphSVGPlugin URL also needs a suitable HTTP(S) preview context.
