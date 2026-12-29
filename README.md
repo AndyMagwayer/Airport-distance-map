@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Keep decorative SVG layers out of pointer hit-testing
+
+[main.css](main.css) sets `pointer-events: none` on `.marker-connector` and `.airplane`, leaving interactive elements available beneath those decorative shapes. When restyling the SVG, retain this rule and verify that dragging still works where the line visually crosses an input target. This is a markup-level check, not verification of the external calculation.
