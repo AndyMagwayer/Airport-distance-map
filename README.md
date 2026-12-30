@@ -37,3 +37,7 @@ This project is licensed under the [MIT License](https://github.com/AndyMagwayer
 ## Contact
 For any inquiries or feedback, please contact the project maintainer:  
 Andy Magwayer - [andymagwayer@gmail.com]
+
+## Make distance changes available as text feedback
+
+The result heading in [index.html](index.html) uses `v-show="distance"` and displays a changing measurement. If building an accessible distance calculator, use a persistent live status element with a concise textual measurement after a completed selection instead of announcing every mousemove. Retain a separate visual readout for the SVG animation.
